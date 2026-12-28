@@ -60,6 +60,8 @@ Unzip the archive and double-click `FolderRack.exe`. No installation, no adminis
   When already up to date the bar shows a single line; failed checks never pop up a dialog; "Settings → Check for updates" now checks immediately and shows the result in the bar.
 - 更新条文案跟随六种界面语言切换，切换主题或语言后更新条状态保持不变。
   The update bar follows all six UI languages and keeps its state when the theme or language changes.
+- 更新重启过程干净利落：旧版本进程自动退出，临时文件自动清理，新版本独立运行。
+  Clean hand-over after an update: the old process exits by itself, temporary files are removed, and the new version runs on its own.
 
 **V1.3.1** — 首个公开版本 / first public release
 
