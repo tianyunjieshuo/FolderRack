@@ -3,7 +3,7 @@
 按项目分组管理常用文件夹，一键把一组文件夹在资源管理器里全部打开。
 Group your frequently used folders by project and open the whole set in one click.
 
-- 当前版本 / Current version: **V1.3.1**
+- 当前版本 / Current version: **V1.3.2**
 - 适用系统 / OS: Windows 10 / 11 (x64)
 - 界面语言 / Languages: 简体中文 · 繁體中文 · English · Русский · Tiếng Việt · ភាសាខ្មែរ
 
@@ -43,8 +43,23 @@ Unzip the archive and double-click `FolderRack.exe`. No installation, no adminis
   **Support card**: one Hide / Show button collapses or restores the QR codes and contact line.
 - **作者主页**：GitHub / Gitee / 抖音 / 微信 / X，每一项都能「直达」或「复制」链接。
   **Author links**: GitHub / Gitee / Douyin / WeChat / X, each with Open and Copy.
+- **自动更新**：标题栏下方的更新条，启动后自动检查新版本；有新版本时一键「立即更新」，自动下载、校验、替换并重启，设置与清单全部保留；可查看更新说明，也可在「更新设置」里填写更新代理地址。
+  **Auto update**: an update bar under the title bar checks for a new version shortly after start-up; one click on "Update now" downloads, verifies, replaces and restarts automatically while keeping your settings and lists. Release notes are one click away, and "Update settings" lets you set a proxy for updates.
 
 ## 更新日志 / Changelog
+
+**V1.3.2**
+
+- 新增自动更新：主界面标题栏下方新增更新条，启动几秒后自动在后台检查新版本。
+  New auto update: an update bar sits under the title bar and silently checks for a new version a few seconds after start-up.
+- 发现新版本时更新条直接提示版本号，按钮变为「立即更新」；点击后显示下载进度，下载完成自动校验与替换，并自动重新打开新版本，项目、设置和清单全部保留。
+  When an update is available the bar shows the new version and the button turns into "Update now"; clicking it shows download progress, then verifies, replaces and restarts automatically with your projects, settings and lists kept intact.
+- 新增「更新说明」与「更新设置」：可查看新版本改了什么，可填写更新代理地址（留空表示直连，可一键复制示例）。
+  New "What's new" and "Update settings": read the release notes, or set a proxy address for updates (leave empty for a direct connection; the example can be copied with one click).
+- 已是最新版本时只显示一行提示；检查失败不会弹窗打扰；菜单「设置 → 检测更新」改为立即检查并显示结果。
+  When already up to date the bar shows a single line; failed checks never pop up a dialog; "Settings → Check for updates" now checks immediately and shows the result in the bar.
+- 更新条文案跟随六种界面语言切换，切换主题或语言后更新条状态保持不变。
+  The update bar follows all six UI languages and keeps its state when the theme or language changes.
 
 **V1.3.1** — 首个公开版本 / first public release
 
